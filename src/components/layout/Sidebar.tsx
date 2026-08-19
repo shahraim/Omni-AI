@@ -52,7 +52,7 @@ const NavContent = memo(function NavContent({
   onNavigate,
 }: {
   pathname: string;
-  user: { full_name: string; email: string; avatar_url?: string } | null;
+  user: { full_name: string; email: string; avatar_url?: string; role?: string } | null;
   logout: () => void;
   collapsed: boolean;
   mobile: boolean;
