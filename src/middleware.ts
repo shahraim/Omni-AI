@@ -1,7 +1,14 @@
 import { NextResponse, type NextRequest } from "next/server";
 import { updateSession } from "@/lib/supabase/middleware";
 
-const publicPaths = ["/", "/login", "/register", "/auth/callback"];
+const publicPaths = [
+  "/",
+  "/login",
+  "/register",
+  "/auth/callback",
+  "/robots.txt",
+  "/sitemap.xml",
+];
 
 /** API routes that do not require a logged-in user */
 const publicApiPrefixes = ["/api/auth", "/api/config"];
