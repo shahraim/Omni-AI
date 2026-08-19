@@ -75,7 +75,7 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
       );
 
       const result = await Promise.race([
-        sessionPromise.then((r) => r),
+        sessionPromise.then((r: { data: { session: Session | null } }) => r),
         timeoutPromise,
       ]);
 
