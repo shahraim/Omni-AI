@@ -26,6 +26,9 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className={`${syne.variable} ${dmSans.variable}`}>
+      <head>
+        <meta name="google-adsense-account" content="ca-pub-2127687147278965" />
+      </head>
       <body className="min-h-screen font-[family-name:var(--font-body)] antialiased">
         <GoogleAdSenseScript />
         <Providers>{children}</Providers>
