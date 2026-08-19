@@ -16,6 +16,7 @@ import {
   CheckCircle2,
 } from "lucide-react";
 import { JsonLd } from "@/components/seo/JsonLd";
+import { LandingAdBanner } from "@/components/ads/LandingAdBanner";
 import { faqItems } from "@/lib/seo";
 import { APP_NAME } from "@/lib/constants";
 import { LandingAtmosphere } from "@/components/landing/LandingAtmosphere";
@@ -277,6 +278,9 @@ export function LandingPageClient() {
               </dl>
             </div>
           </section>
+
+          {/* Ad */}
+          <LandingAdBanner />
 
           {/* Final CTA */}
           <section className="relative px-6 pb-28" aria-label="Call to action">
