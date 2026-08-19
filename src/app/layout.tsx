@@ -28,6 +28,10 @@ export default function RootLayout({
     <html lang="en" className={`${syne.variable} ${dmSans.variable}`}>
       <head>
         <meta name="google-adsense-account" content="ca-pub-2127687147278965" />
+        <meta
+          name="google-site-verification"
+          content="saRJ9Npz0q3xLq0VaGE6cyY2oayMmaA-XWb9B8JZ7TY"
+        />
       </head>
       <body className="min-h-screen font-[family-name:var(--font-body)] antialiased">
         <GoogleAdSenseScript />
