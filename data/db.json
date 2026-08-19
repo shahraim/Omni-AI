@@ -1,0 +1,51 @@
+{
+  "users": [
+    {
+      "email": "shahraim.khan27112002@gmail.com",
+      "full_name": "Shahraim Khan",
+      "password_hash": "$2b$10$Zlsc9R15S2rGFUoYTRhjMODtTwaYG.8qP7uniVeUnIQAeTmdLf1V6",
+      "role": "user",
+      "id": "15ff2ba6-553f-44d8-a16d-f9d33384e382",
+      "created_date": "2026-07-01T16:13:26.211Z"
+    }
+  ],
+  "userUsage": [
+    {
+      "user_email": "shahraim.khan27112002@gmail.com",
+      "tool_name": "translator",
+      "usage_count": 4,
+      "id": "cff4e6a4-33e5-4f4f-b61f-5bfd4b428997",
+      "created_date": "2026-07-01T16:16:26.540Z",
+      "updated_date": "2026-07-01T16:32:08.521Z"
+    },
+    {
+      "user_email": "shahraim.khan27112002@gmail.com",
+      "tool_name": "image-generator",
+      "usage_count": 1,
+      "id": "9d967d0d-edcb-42cb-b07b-f2f774adc12b",
+      "created_date": "2026-07-01T16:17:12.600Z",
+      "updated_date": "2026-07-01T16:17:12.600Z"
+    },
+    {
+      "user_email": "shahraim.khan27112002@gmail.com",
+      "tool_name": "text-to-speech",
+      "usage_count": 6,
+      "id": "2e919133-e9c6-4b18-a9fb-7973f90d2c2a",
+      "created_date": "2026-07-01T16:30:16.026Z",
+      "updated_date": "2026-07-01T16:31:01.070Z"
+    }
+  ],
+  "subscriptions": [
+    {
+      "user_email": "shahraim.khan27112002@gmail.com",
+      "plan": "yearly",
+      "status": "active",
+      "start_date": "2026-07-01",
+      "end_date": "2027-07-01",
+      "card_last_four": "4242",
+      "id": "a19d4d23-7929-4eaa-8d6a-52115edaf928",
+      "created_date": "2026-07-01T16:15:14.828Z",
+      "updated_date": "2026-07-01T16:15:14.828Z"
+    }
+  ]
+}
